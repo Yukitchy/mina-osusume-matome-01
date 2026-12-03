@@ -1,0 +1,288 @@
+{
+ "site": "EAT MAP",
+ "area": "Akihabara",
+ "area_jp": "秋葉原",
+ "title": "Tonkatsu & Ramen",
+ "lede": "Three pork-cutlet places and four ramen shops near Akihabara Station. All open on a weekday afternoon.",
+ "station": "JR Akihabara",
+ "checked": "2026-12-03",
+ "cats": {
+  "tonkatsu": {
+   "label": "Tonkatsu",
+   "color": "#121212"
+  },
+  "ramen": {
+   "label": "Ramen",
+   "color": "#1B8A3F"
+  }
+ },
+ "rating_src": "Tabelog",
+ "rating_note": "On Tabelog, 3.5 and up is very good.",
+ "shops": [
+  {
+   "id": "wakou",
+   "cat": "tonkatsu",
+   "name": "WAKOU YODOBASHI AKIBA",
+   "short": "Wakou",
+   "tag": "Cutlet sets",
+   "genre": "Tonkatsu set meals",
+   "jp": "とんかつ和幸 ヨドバシAkiba店",
+   "lat": 35.698519968707636,
+   "lng": 139.77456216455334,
+   "walk": 1,
+   "hours": "11:00 to 23:00, last order 22:00",
+   "open": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "23:00"
+    }
+   ],
+   "note": "Pork cutlet set meals on the 8th floor of Yodobashi Akiba, right by the station. Reviewers say the rice, miso soup and shredded cabbage are free to refill. Cards and QR payments accepted.",
+   "rating": 3.07,
+   "photos": [
+    "img/wakou-1.jpg",
+    "img/wakou-2.jpg",
+    "img/wakou-3.jpg"
+   ],
+   "maps": "https://www.google.com/maps/search/?api=1&query=%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4%E5%92%8C%E5%B9%B8%20%E3%83%A8%E3%83%89%E3%83%90%E3%82%B7Akiba%E5%BA%97%20%E7%A5%9E%E7%94%B0%E8%8A%B1%E5%B2%A1%E7%94%BA1-1%20%E3%83%A8%E3%83%89%E3%83%90%E3%82%B7Akiba%208F",
+   "menu": "https://tabelog.com/tokyo/A1310/A131001/13268426/dtlmenu/"
+  },
+  {
+   "id": "suzuya",
+   "cat": "tonkatsu",
+   "name": "SUZUYA AKIHABARA",
+   "short": "Suzuya",
+   "tag": "Cutlet chazuke",
+   "genre": "Tonkatsu chazuke",
+   "jp": "すずや 秋葉原店",
+   "lat": 35.700811637900244,
+   "lng": 139.77284148341596,
+   "walk": 2,
+   "hours": "11:00 to 22:00, last order 21:30",
+   "open": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "22:00"
+    }
+   ],
+   "note": "A pork cutlet shop open since 1954, on the 3rd floor of Akihabara UDX. The house dish is tonkatsu chazuke: cutlet with tea poured over it. Reviewers say rice, cabbage, miso soup and pickles can be refilled. Cards accepted, no QR payments.",
+   "rating": 3.33,
+   "photos": [
+    "img/suzuya-1.jpg",
+    "img/suzuya-2.jpg",
+    "img/suzuya-3.jpg"
+   ],
+   "maps": "https://www.google.com/maps/search/?api=1&query=%E3%81%99%E3%81%9A%E3%82%84%20%E7%A7%8B%E8%91%89%E5%8E%9F%E5%BA%97%20%E5%A4%96%E7%A5%9E%E7%94%B04-14-1%20%E7%A7%8B%E8%91%89%E5%8E%9FUDX%E3%83%93%E3%83%AB%203F",
+   "menu": "https://tabelog.com/tokyo/A1310/A131001/13021934/dtlmenu/"
+  },
+  {
+   "id": "katsuya",
+   "cat": "tonkatsu",
+   "name": "KATSUYA AKIHABARA",
+   "short": "Katsuya",
+   "tag": "Budget cutlet",
+   "genre": "Budget pork cutlet",
+   "jp": "かつや 秋葉原店",
+   "lat": 35.6985492187064,
+   "lng": 139.77075468455632,
+   "walk": 3,
+   "hours": "07:00 to 23:00",
+   "open": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "07:00",
+     "c": "23:00"
+    }
+   ],
+   "note": "A cheap cutlet chain with about 20 seats, open from early morning to late night. You order at a touch-panel ticket machine that takes cards and QR payments.",
+   "rating": 3.16,
+   "photos": [
+    "img/katsuya-1.jpg",
+    "img/katsuya-2.jpg",
+    "img/katsuya-3.jpg"
+   ],
+   "maps": "https://www.google.com/maps/search/?api=1&query=%E3%81%8B%E3%81%A4%E3%82%84%20%E7%A7%8B%E8%91%89%E5%8E%9F%E5%BA%97%20%E5%A4%96%E7%A5%9E%E7%94%B01-4-11",
+   "menu": "https://tabelog.com/tokyo/A1310/A131001/13121439/dtlmenu/"
+  },
+  {
+   "id": "jangara",
+   "cat": "ramen",
+   "name": "KYUSHU JANGARA AKIHABARA",
+   "short": "Jangara",
+   "tag": "Tonkotsu ramen",
+   "genre": "Tonkotsu ramen",
+   "jp": "九州じゃんがららあめん 秋葉原本店",
+   "lat": 35.70079003789958,
+   "lng": 139.77068818341723,
+   "walk": 3,
+   "hours": "11:00 to 22:00, last order 21:45",
+   "open": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "22:00"
+    }
+   ],
+   "note": "Rich pork-bone ramen from Kyushu. Open every day.",
+   "rating": 3.47,
+   "photos": [
+    "img/jangara-3.jpg",
+    "img/jangara-1.jpg",
+    "img/jangara-2.jpg"
+   ],
+   "maps": "https://www.google.com/maps/search/?api=1&query=%E4%B9%9D%E5%B7%9E%E3%81%98%E3%82%83%E3%82%93%E3%81%8C%E3%82%89%E3%82%89%E3%81%82%E3%82%81%E3%82%93%20%E7%A7%8B%E8%91%89%E5%8E%9F%E6%9C%AC%E5%BA%97%20%E5%A4%96%E7%A5%9E%E7%94%B03-11-6",
+   "menu": "https://tabelog.com/tokyo/A1310/A131001/13000344/dtlmenu/"
+  },
+  {
+   "id": "ifu",
+   "cat": "ramen",
+   "name": "IFU AKIHABARA",
+   "short": "IFU",
+   "tag": "Miso ramen",
+   "genre": "Miso ramen",
+   "jp": "威風 秋葉原店",
+   "lat": 35.69768003790298,
+   "lng": 139.77516408338266,
+   "walk": 4,
+   "hours": "08:00 to 07:00 (next morning)",
+   "open": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "08:00",
+     "c": "31:00"
+    }
+   ],
+   "note": "Miso ramen specialist, open almost around the clock. The ticket machine has an English mode. Large noodles are free.",
+   "rating": 3.29,
+   "photos": [
+    "img/ifu-1.jpg",
+    "img/ifu-2.jpg",
+    "img/ifu-3.jpg"
+   ],
+   "maps": "https://www.google.com/maps/search/?api=1&query=%E5%A8%81%E9%A2%A8%20%E7%A7%8B%E8%91%89%E5%8E%9F%E5%BA%97%20%E7%A5%9E%E7%94%B0%E4%BD%90%E4%B9%85%E9%96%93%E7%94%BA1-20",
+   "menu": "https://tabelog.com/tokyo/A1310/A131001/13011834/dtlmenu/"
+  },
+  {
+   "id": "tanaka",
+   "cat": "ramen",
+   "name": "TANAKA SOBA AKIHABARA",
+   "short": "Tanaka Soba",
+   "tag": "Chuka soba",
+   "genre": "Chuka soba",
+   "jp": "田中そば店 秋葉原店",
+   "lat": 35.70235238870396,
+   "lng": 139.77067340459482,
+   "walk": 5,
+   "hours": "11:00 to 21:00",
+   "open": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "21:00"
+    }
+   ],
+   "note": "Chuka soba in a clear, light pork broth, on the Suehirocho side of Akihabara. Open every day.",
+   "rating": 3.67,
+   "photos": [
+    "img/tanaka-1.jpg",
+    "img/tanaka-2.jpg",
+    "img/tanaka-3.jpg"
+   ],
+   "maps": "https://www.google.com/maps/search/?api=1&query=%E7%94%B0%E4%B8%AD%E3%81%9D%E3%81%B0%E5%BA%97%20%E7%A7%8B%E8%91%89%E5%8E%9F%E5%BA%97%20%E5%A4%96%E7%A5%9E%E7%94%B03-8-3%20%E7%AC%AC1%E9%87%9D%E8%B0%B7%E3%83%93%E3%83%AB%201F",
+   "menu": "https://tabelog.com/tokyo/A1311/A131101/13137336/dtlmenu/"
+  },
+  {
+   "id": "kikanbo",
+   "cat": "ramen",
+   "name": "KIKANBO KANDA HONTEN",
+   "short": "Kikanbo",
+   "tag": "Spicy miso",
+   "genre": "Spicy miso ramen",
+   "jp": "カラシビ味噌らー麺 鬼金棒 神田本店",
+   "lat": 35.69370647871,
+   "lng": 139.77241424450625,
+   "walk": 2,
+   "hours": "Mon to Sat and holidays 11:00 to 21:30, Sunday 11:00 to 16:00",
+   "open": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "o": "11:00",
+     "c": "21:30"
+    },
+    {
+     "d": [
+      0
+     ],
+     "o": "11:00",
+     "c": "16:00"
+    }
+   ],
+   "note": "Red miso broth with chili and Sichuan pepper. You can ask for it milder. It is a 2-minute walk from Kanda Station, one stop from Akihabara on the JR line.",
+   "rating": 3.72,
+   "photos": [
+    "img/kikanbo-1.jpg",
+    "img/kikanbo-2.jpg",
+    "img/kikanbo-3.jpg"
+   ],
+   "maps": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%A9%E3%82%B7%E3%83%93%E5%91%B3%E5%99%8C%E3%82%89%E3%83%BC%E9%BA%BA%20%E9%AC%BC%E9%87%91%E6%A3%92%20%E7%A5%9E%E7%94%B0%E6%9C%AC%E5%BA%97%20%E9%8D%9B%E5%86%B6%E7%94%BA2-10-9",
+   "menu": "https://tabelog.com/tokyo/A1310/A131002/13097205/dtlmenu/"
+  }
+ ]
+}
